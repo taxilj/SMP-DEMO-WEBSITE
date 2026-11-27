@@ -1,0 +1,28 @@
+import "./globals.css";
+import SiteFooter from "./components/site-footer";
+import SiteHeader from "./components/site-header";
+
+export const metadata = {
+  title: {
+    default: "SMB Enterprise | Gum powders for paper and packaging",
+    template: "%s | SMB Enterprise",
+  },
+  description: "Explore SMB Enterprise’s corrugation gum powder, pasting gum powder, and Dextgin. Prepare a product enquiry for the sales team in Tundali, Mehsana.",
+  robots: { index: false, follow: false },
+  icons: { icon: "/assets/mark.png" },
+};
+
+export const viewport = { themeColor: "#102c38" };
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>
+        <a className="skip-link" href="#main">Skip to content</a>
+        <SiteHeader />
+        {children}
+        <SiteFooter />
+      </body>
+    </html>
+  );
+}
