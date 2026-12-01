@@ -26,7 +26,9 @@ npm start
 - `/products` — catalogue
 - `/products/corrugation-gum-powder` — Corrugation Gum Powder detail
 - `/products/pasting-gum-powder` — Pasting Gum Powder detail
-- `/products/dextgin` — Dextgin detail
+- `/products/dextrin-gum-powder` — Dextrin Gum Powder detail
+- `/products/auto-plant-gum-powder` — Auto Plant Gum Powder detail
+- `/products/dextgin` — legacy alias for Dextrin Gum Powder
 - `/applications` — buyer application guide
 - `/about` — company and location
 - `/why-choose-us` — verified reasons and buyer FAQ
@@ -35,17 +37,18 @@ npm start
 
 ## Confirmed details used
 
-- Sales: `+91 63539 78654`
-- Office: `+91 85115 03417`
+- Mobile: `+91 73597 03513`, `+91 99246 64635`, `+91 95121 67102`
 - Email: `infosmbenterprise@gmail.com`
-- Address: `Plot No. B/42–43, Someshwar Industrial Park, Tundali, Mehsana, Gujarat`
-- Products printed on the supplied card: Corrugation Gum Powder, Pasting Gum Powder, Dextgin
+- Address: `Plot No. B/42–43, Someshwar Industrial Park, At Post: Tundali, Taluka & District: Mehsana, Gujarat`
+- Products in the supplied brochure: Corrugation Gum Powder, Pasting Gum Powder, Dextrin Gum Powder, Auto Plant Gum Powder
+- Packing shown in the brochure: `25 kg`, `30 kg`, `50 kg`, or as required
 
 ## Handover checks for SMB
 
-- Confirm that the product name `Dextgin` is spelled correctly and confirm its intended application.
 - Confirm grades, pack sizes, certifications, stock, pricing, sample availability, and delivery terms before publishing.
 - Add real SMB manufacturing or team photography if supplied later. Current image assets are labelled illustrative.
 - The enquiry is a browser-side demo: it does not submit to a backend. It builds a reviewed `mailto:` draft and supports clipboard copy.
+
+The brochure did not show an email address; the existing website email is retained until SMB supplies a replacement or confirms it.
 
 The demo is intentionally noindexed and `robots.txt` disallows crawling.

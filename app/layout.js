@@ -9,7 +9,7 @@ export const metadata = {
     default: "SMB Enterprise | Gum powders for paper and packaging",
     template: "%s | SMB Enterprise",
   },
-  description: "Explore SMB Enterprise’s corrugation gum powder, pasting gum powder, and Dextgin. Prepare a product enquiry for the sales team in Tundali, Mehsana.",
+  description: "Explore SMB Enterprise’s gum powders for corrugation, packaging, paper and board, and auto plant applications. Prepare a product enquiry for the sales team in Tundali, Mehsana.",
   robots: { index: false, follow: false },
   icons: { icon: "/assets/mark.png" },
 };

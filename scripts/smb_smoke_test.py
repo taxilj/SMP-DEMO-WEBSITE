@@ -8,6 +8,8 @@ ROUTES = [
     "/products",
     "/products/corrugation-gum-powder",
     "/products/pasting-gum-powder",
+    "/products/dextrin-gum-powder",
+    "/products/auto-plant-gum-powder",
     "/products/dextgin",
     "/applications",
     "/about",

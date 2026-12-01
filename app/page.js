@@ -6,7 +6,7 @@ import { salesNumber } from "./business";
 
 export const metadata = {
   title: "Gum powders for paper and packaging",
-  description: "Meet SMB Enterprise, a manufacturer in Tundali, Mehsana, with corrugation gum powder, pasting gum powder, and Dextgin on its product range.",
+  description: "Meet SMB Enterprise, a manufacturer in Tundali, Mehsana, with gum powders for corrugation, packaging, paper and board, and auto plant applications.",
 };
 
 export default function HomePage() {
@@ -16,14 +16,14 @@ export default function HomePage() {
         <div className="shell hero-grid">
           <div className="hero-copy">
             <p className="eyebrow"><span /> Manufacturer / Tundali, Mehsana</p>
-            <h1>Gum powder for paper &amp; packaging.<em>Talk to SMB sales.</em></h1>
-            <p className="hero-lede">We manufacture corrugation gum powder, pasting gum powder, and Dextgin in Mehsana. Choose a product, share your quantity and city, and ask for a quote.</p>
+            <h1>Strong bond. Stronger business.<em>Talk to SMB sales.</em></h1>
+            <p className="hero-lede">We manufacture premium gum powders for corrugation, packaging, paper and board, and auto plant applications in Mehsana. Choose a product, share your quantity and city, and ask for a quote.</p>
             <div className="hero-actions">
               <Link className="button button-dark" href="/request-a-quote">Request a quote <span aria-hidden="true">↗</span></Link>
               <Link className="button button-text" href="/products">See the product range</Link>
             </div>
             <div className="hero-facts">
-              <div><span>01</span><strong>3 products</strong></div>
+              <div><span>01</span><strong>4 products</strong></div>
               <div><span>02</span><strong>Direct sales</strong></div>
               <div><span>03</span><strong>Tundali, Mehsana</strong></div>
             </div>
@@ -48,7 +48,7 @@ export default function HomePage() {
       <section className="section shell product-section" aria-labelledby="products-title">
         <div className="section-topline"><p className="eyebrow"><span /> Product catalogue</p><Link className="text-link" href="/products">View all products <span aria-hidden="true">↗</span></Link></div>
         <div className="product-grid">
-          {products.map((product, index) => <ProductCard key={product.slug} product={product} featured={index === 0} />)}
+          {products.map((product, index) => <ProductCard key={product.slug} product={product} index={index} featured={index === 0} />)}
         </div>
       </section>
 

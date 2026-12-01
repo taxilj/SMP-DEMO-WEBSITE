@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { mapUrl, officeNumber, salesEmail, salesNumber } from "../business";
+import { mapUrl, salesEmail, salesNumbers } from "../business";
 
 export default function SiteFooter() {
   return (
@@ -7,7 +7,7 @@ export default function SiteFooter() {
       <div className="shell footer-grid">
         <div>
           <p className="footer-kicker">SMB Enterprise</p>
-          <p className="footer-intro">Manufacturer of corrugation gum powder, pasting gum powder, and Dextgin in Tundali, Mehsana.</p>
+          <p className="footer-intro">Manufacturer of gum powders for corrugation, packaging, paper &amp; board, and auto plant applications in Tundali, Mehsana.</p>
         </div>
         <div>
           <p className="footer-label">Explore</p>
@@ -19,10 +19,9 @@ export default function SiteFooter() {
           </div>
         </div>
         <div>
-          <p className="footer-label">Sales desk</p>
+          <p className="footer-label">Mobile numbers</p>
           <div className="footer-links">
-            <a href={salesNumber.href}>{salesNumber.label}</a>
-            <a href={officeNumber.href}>{officeNumber.label}</a>
+            {salesNumbers.map((number) => <a key={number.href} href={number.href}>{number.label}</a>)}
             <a href={`mailto:${salesEmail}`}>{salesEmail}</a>
             <a href={mapUrl} target="_blank" rel="noopener noreferrer">Open in Maps</a>
           </div>

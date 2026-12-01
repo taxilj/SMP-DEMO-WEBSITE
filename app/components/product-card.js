@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-export default function ProductCard({ product, featured = false }) {
+export default function ProductCard({ product, featured = false, index = 0 }) {
   return (
     <article className={`product-card${featured ? " is-featured" : ""}`}>
       <div className="product-card-media">
@@ -9,10 +9,11 @@ export default function ProductCard({ product, featured = false }) {
         <span className="image-note">Illustrative imagery</span>
       </div>
       <div className="product-card-body">
-        <div className="product-index">0{product.slug === "dextgin" ? "3" : product.slug.startsWith("pasting") ? "2" : "1"}</div>
+        <div className="product-index">0{index + 1}</div>
         <p className="card-label">{product.application}</p>
         <h3>{product.name}</h3>
         <p>{product.summary}</p>
+        <p className="product-pack"><strong>Pack sizes:</strong> {product.packSizes.join(" · ")} <span>(as required)</span></p>
         <Link className="text-link" href={`/products/${product.slug}`}>View product details <span aria-hidden="true">↗</span></Link>
       </div>
     </article>

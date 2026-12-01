@@ -120,6 +120,9 @@ address { font-style: normal; }
 .product-card-body .card-label { margin-top: 27px; }
 .product-card-body h3 { margin-top: 11px; }
 .product-card-body > p:not(.card-label) { margin-top: 12px; color: var(--muted); font-size: .94rem; }
+.product-pack { font-size: .78rem !important; line-height: 1.45; }
+.product-pack strong { color: var(--ink); }
+.product-pack span { color: var(--muted); }
 .product-card-body .text-link { margin-top: 29px; }
 
 .home-quote-band { color: var(--white); background: var(--ink); }
@@ -172,6 +175,7 @@ address { font-style: normal; }
 .detail-content { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(40px, 10vw, 150px); }
 .detail-main h2 { max-width: 650px; margin-top: 18px; }
 .detail-main > p:not(.eyebrow) { max-width: 42rem; margin-top: 24px; color: var(--muted); font-size: 1.05rem; }
+.detail-pack { padding-top: 16px; border-top: 1px solid var(--line); font-size: .9rem !important; }
 .ask-panel { align-self: start; padding: 30px; background: var(--cream); }
 .ask-panel h3 { margin-top: 12px; }
 .ask-panel ul { display: grid; gap: 15px; margin: 26px 0 28px; padding: 0; list-style: none; }
