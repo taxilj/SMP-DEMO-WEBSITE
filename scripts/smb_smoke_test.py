@@ -56,8 +56,9 @@ with sync_playwright() as p:
     assert page.url.rstrip("/").endswith("/products"), page.url
 
     page.goto(BASE + "/products/corrugation-gum-powder", wait_until="domcontentloaded")
+    page.wait_for_url("**/products/corrugation-gum-powder")
     page.get_by_role("link", name="Enquire about Corrugation gum").click()
-    page.wait_for_timeout(500)
+    page.wait_for_url("**/request-a-quote?product=corrugation-gum-powder")
     assert page.url.endswith("/request-a-quote?product=corrugation-gum-powder")
     assert page.locator('select[name="product"]').input_value() == "Corrugation Gum Powder"
 
