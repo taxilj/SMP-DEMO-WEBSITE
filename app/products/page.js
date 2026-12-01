@@ -12,7 +12,7 @@ export default function ProductsPage() {
     <main id="main">
       <section className="page-hero page-hero-navy">
         <div className="shell page-hero-grid">
-          <div><p className="eyebrow eyebrow-light"><span /> Product catalogue</p><h1>Three names to take into a sales conversation.</h1><p>Choose the closest application, then use the detail page to prepare the questions that matter to your process.</p></div>
+          <div><p className="eyebrow eyebrow-light"><span /> Product catalogue</p><h1>Our 3 products.</h1><p>Choose the product closest to your work. Then share your quantity and city so sales can guide you.</p></div>
           <div className="page-hero-index"><span>SMB / 03</span><strong>Product<br />range</strong></div>
         </div>
       </section>

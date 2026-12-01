@@ -82,7 +82,7 @@ export default function QuoteForm({ initialProduct = "" }) {
       <div className="form-heading">
         <p className="card-label">Start with the details sales needs</p>
         <h2>Build your enquiry</h2>
-        <p>Use approximate information if you are still comparing options. Sales can confirm grades, pack sizes, samples, and delivery.</p>
+        <p>Approximate details are okay. Sales will confirm grade, pack size, sample, price, stock, and delivery.</p>
       </div>
       <div className="form-fields">
         <label>Full name <span>*</span><input name="name" value={values.name} autoComplete="name" required maxLength={100} pattern=".*\S.*" placeholder="Your name" /></label>
@@ -95,7 +95,7 @@ export default function QuoteForm({ initialProduct = "" }) {
       </div>
       <div className="form-footer">
         <button className="button button-dark" type="submit">Preview enquiry <span aria-hidden="true">↗</span></button>
-        <p id="demo-note">No data is sent from this demo. You review the draft before opening your email app.</p>
+        <p id="demo-note">Nothing is sent automatically. Review the draft before opening email.</p>
       </div>
       {draft && (
         <div className="quote-result" aria-live="polite">

@@ -16,17 +16,18 @@ export default function HomePage() {
         <div className="shell hero-grid">
           <div className="hero-copy">
             <p className="eyebrow"><span /> Manufacturer / Tundali, Mehsana</p>
-            <h1>Material for the bond behind <em>better board.</em></h1>
-            <p className="hero-lede">SMB Enterprise manufactures corrugation gum powder, pasting gum powder, and Dextgin for buyers who need a clear conversation before they buy.</p>
+            <h1>Gum powder for paper &amp; packaging.<em>Talk to SMB sales.</em></h1>
+            <p className="hero-lede">We manufacture corrugation gum powder, pasting gum powder, and Dextgin in Mehsana. Choose a product, share your quantity and city, and ask for a quote.</p>
             <div className="hero-actions">
               <Link className="button button-dark" href="/request-a-quote">Request a quote <span aria-hidden="true">↗</span></Link>
               <Link className="button button-text" href="/products">See the product range</Link>
             </div>
             <div className="hero-facts">
-              <div><span>01</span><strong>Three products on the SMB card</strong></div>
-              <div><span>02</span><strong>Direct sales conversation</strong></div>
-              <div><span>03</span><strong>Made in Tundali, Mehsana</strong></div>
+              <div><span>01</span><strong>3 products</strong></div>
+              <div><span>02</span><strong>Direct sales</strong></div>
+              <div><span>03</span><strong>Tundali, Mehsana</strong></div>
             </div>
+            <p className="hero-simple-note"><strong>How it works:</strong> choose a product → share quantity + city → sales confirms the next step.</p>
           </div>
           <figure className="hero-figure">
             <Image src="/assets/corrugated-kraft.webp" alt="Illustrative close-up of stacked corrugated kraft board" width={1200} height={900} priority sizes="(max-width: 760px) 100vw, 50vw" />
@@ -38,8 +39,8 @@ export default function HomePage() {
       <section className="section shell intro-section" aria-labelledby="range-title">
         <div className="section-marker">The range</div>
         <div>
-          <h2 id="range-title">Start with the application. Finish with the right sales question.</h2>
-          <p className="section-lede">The catalogue gives buyers a useful starting point. Grades, pack sizes, samples, pricing, stock, and delivery are for SMB sales to confirm.</p>
+          <h2 id="range-title">Choose a product. Share your requirement. Get a clear reply.</h2>
+          <p className="section-lede">Use the catalogue as a starting point. SMB sales can confirm grade, pack size, sample, price, stock, and delivery.</p>
           <Link className="text-link" href="/applications">Find your starting point <span aria-hidden="true">↗</span></Link>
         </div>
       </section>
@@ -53,7 +54,7 @@ export default function HomePage() {
 
       <section className="home-quote-band">
         <div className="shell quote-band-inner">
-          <div><p className="eyebrow eyebrow-light"><span /> From requirement to enquiry</p><h2>Bring the paper, board, quantity, and city. We’ll make the next question clear.</h2></div>
+          <div><p className="eyebrow eyebrow-light"><span /> Simple enquiry</p><h2>Tell us what you make, how much you need, and where to deliver.</h2></div>
           <div className="quote-band-action"><p>Prefer a quick call?</p><a href={salesNumber.href}>{salesNumber.label}</a><Link className="button button-kraft" href="/request-a-quote">Prepare an enquiry</Link></div>
         </div>
       </section>

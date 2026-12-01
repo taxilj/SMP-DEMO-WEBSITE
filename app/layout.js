@@ -1,6 +1,8 @@
 import "./globals.css";
 import SiteFooter from "./components/site-footer";
 import SiteHeader from "./components/site-header";
+import Link from "next/link";
+import { salesNumber } from "./business";
 
 export const metadata = {
   title: {
@@ -22,6 +24,16 @@ export default function RootLayout({ children }) {
         <SiteHeader />
         {children}
         <SiteFooter />
+        <div className="mobile-quick-actions" aria-label="Quick contact actions">
+          <a href={salesNumber.href}>
+            <span>Call sales</span>
+            <strong>{salesNumber.label}</strong>
+          </a>
+          <Link href="/request-a-quote">
+            <span>Need a price?</span>
+            <strong>Request a quote <span aria-hidden="true">↗</span></strong>
+          </Link>
+        </div>
       </body>
     </html>
   );

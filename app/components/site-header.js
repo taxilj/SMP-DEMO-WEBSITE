@@ -36,7 +36,7 @@ export default function SiteHeader() {
           onClick={() => setOpen((current) => !current)}
         >
           <span className="sr-only">{open ? "Close" : "Open"} navigation</span>
-          <span aria-hidden="true" className="menu-icon"><i /><i /><i /></span>
+          <span aria-hidden="true" className={`menu-icon${open ? " is-open" : ""}`}><i /><i /><i /></span>
         </button>
 
         <nav id="primary-navigation" className={`primary-nav${open ? " is-open" : ""}`} aria-label="Main navigation">
@@ -50,7 +50,10 @@ export default function SiteHeader() {
           })}
         </nav>
 
-        <Link className="button button-small header-quote" href="/request-a-quote" onClick={closeMenu}>Request a quote</Link>
+        <Link className="button button-small header-quote" href="/request-a-quote" onClick={closeMenu}>
+          <span className="header-quote-full">Request a quote</span>
+          <span className="header-quote-short">Quote</span>
+        </Link>
       </div>
     </header>
   );
