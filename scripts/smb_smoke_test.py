@@ -6,6 +6,7 @@ BASE = os.environ.get("SMB_BASE", "http://127.0.0.1:3000")
 ROUTES = [
     "/",
     "/products",
+    "/catalogue",
     "/products/corrugation-gum-powder",
     "/products/pasting-gum-powder",
     "/products/dextrin-gum-powder",
@@ -44,6 +45,11 @@ with sync_playwright() as p:
             assert page.locator("main#main").count() == 1, f"missing main on {route}"
             assert page.locator('meta[name="robots"]').get_attribute("content").find("noindex") >= 0
             assert_no_overflow(page, width)
+
+    brochure = page.request.get(BASE + "/catalogue/smb-enterprise-brochure.pdf")
+    assert brochure.ok, f"brochure failed: {brochure.status}"
+    assert "application/pdf" in brochure.headers.get("content-type", ""), brochure.headers
+    assert len(brochure.body()) > 2_000_000, "brochure asset is unexpectedly small"
 
     page.set_viewport_size({"width": 390, "height": 844})
     page.goto(BASE + "/", wait_until="domcontentloaded")

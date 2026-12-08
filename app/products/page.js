@@ -12,7 +12,7 @@ export default function ProductsPage() {
     <main id="main">
       <section className="page-hero page-hero-navy">
         <div className="shell page-hero-grid">
-          <div><p className="eyebrow eyebrow-light"><span /> Product catalogue</p><h1>Our 4 products.</h1><p>Choose the product closest to your work. Then share your quantity and city so sales can guide you. Packing is available in 25 kg, 30 kg, 50 kg, or as required.</p></div>
+          <div><p className="eyebrow eyebrow-light"><span /> Product catalogue</p><h1>Our 4 products.</h1><p>Choose the product closest to your work. Then share your quantity and city so sales can guide you. Packing is available in 25 kg, 30 kg, 50 kg, or as required.</p><div className="catalogue-actions"><Link className="button button-kraft" href="/catalogue">View brochure <span aria-hidden="true">↗</span></Link></div></div>
           <div className="page-hero-index"><span>SMB / 03</span><strong>Product<br />range</strong></div>
         </div>
       </section>

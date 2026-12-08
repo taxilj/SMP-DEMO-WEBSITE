@@ -24,6 +24,7 @@ npm start
 
 - `/` — Home
 - `/products` — catalogue
+- `/catalogue` — view or download the client-supplied five-page brochure
 - `/products/corrugation-gum-powder` — Corrugation Gum Powder detail
 - `/products/pasting-gum-powder` — Pasting Gum Powder detail
 - `/products/dextrin-gum-powder` — Dextrin Gum Powder detail
@@ -50,5 +51,7 @@ npm start
 - The enquiry is a browser-side demo: it does not submit to a backend. It builds a reviewed `mailto:` draft and supports clipboard copy.
 
 The brochure did not show an email address; the existing website email is retained until SMB supplies a replacement or confirms it.
+
+The brochure is published at `public/catalogue/smb-enterprise-brochure.pdf` and is available at `/catalogue`. It is embedded for browser viewing and also has a direct download fallback.
 
 The demo is intentionally noindexed and `robots.txt` disallows crawling.

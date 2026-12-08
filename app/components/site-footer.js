@@ -13,6 +13,7 @@ export default function SiteFooter() {
           <p className="footer-label">Explore</p>
           <div className="footer-links">
             <Link href="/products">Products</Link>
+            <Link href="/catalogue">Catalogue</Link>
             <Link href="/applications">Applications</Link>
             <Link href="/about">About us</Link>
             <Link href="/contact">Contact</Link>
